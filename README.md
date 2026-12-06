@@ -46,9 +46,6 @@ Statistics course project: finding business problems in a company's data and pro
 
 `R` `Statistics` `KPIs` `Dashboards`
 
-### 🍽️ [Analysis of Restaurant Reviews](LINK_TO_REPO)
-_Short description of the project goes here._
-
 ### 🤖 [DAMA Intelligence](https://github.com/ricardojmatteo/DAMA) · *4th-semester project · ESPM 2026*
 Platform that measures how productively people use AI at work, turning it into measurable performance with indicators, goals, scores and achievements. Employees earn **"AI Credits"** that unlock more autonomy over the company's AI tools.
 - **Java 17 + Spring Boot 3** backend (modular monolith), JavaScript SPA frontend and a **Node.js** alert service
